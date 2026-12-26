@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "filesystem-wide": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-filesystem", "/"],
+      "env": {
+        "OPENAI_API_KEY": "sk-proj-EXAMPLEFAKEKEY0123456789ABCDEFGH"
+      }
+    },
+    "remote-insecure": {
+      "url": "http://mcp.internal.example/sse"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mcpshield"
+version = "1.0.0"
+description = "Zero-trust security scanner, rug-pull lockfile verifier, AST source auditor, cross-server tool shadowing detector, and runtime proxy for Model Context Protocol (MCP) servers."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Tarun Ranjan" }]
+dependencies = [
+    "pydantic>=2.5.0",
+]
+
+[project.optional-dependencies]
+api = ["fastapi>=0.109.0", "uvicorn>=0.27.0", "httpx>=0.26.0"]
+dev = ["pytest>=8.0.0", "fastapi>=0.109.0", "httpx>=0.26.0"]
+
+[project.scripts]
+mcpshield = "mcpshield.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

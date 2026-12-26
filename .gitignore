@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+__pycache__/
+*.py[oc]
+*.pyo
+build/
+dist/
+wheels/
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+*.sarif.json
+reports/
+.DS_Store
+Thumbs.db
